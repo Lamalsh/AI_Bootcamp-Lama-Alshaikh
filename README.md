@@ -110,7 +110,7 @@ Seven classifiers, each in a pipeline (`preprocessor` -> `SelectKBest` -> model,
 | Random Forest | n_estimators=200, max_depth=3, min_samples_leaf=10, max_features=sqrt | all features |
 | Gradient Boosting | n_estimators=100, learning_rate=0.05, max_depth=1, subsample=0.8 | k=5 (mutual information) |
 | SVC | kernel=rbf, C=10, gamma=0.01 | k=10 (mutual information) |
-| Naive Bayes (hybrid) | [TODO: paste best parameters] | [TODO: k_num and score function] |
+| Naive Bayes (hybrid) | alpha= 5.0 , var_smoothing=0.01| k_num= 8, score_func = f_classif |
 
 **Hybrid Naive Bayes:** `GaussianNB` for numeric features (after a quantile-to-normal transform) and `CategoricalNB` for categorical features; the two log-posteriors are combined and the class prior is subtracted once.
 
